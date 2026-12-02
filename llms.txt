@@ -1,0 +1,26 @@
+# Immanuel Savio Donbosco (Manny)
+
+> Senior Applied Machine Learning Scientist on the Recommendation Systems team at W.W. Grainger in Chicago. Builds RAG and graph-RAG assistants, text-to-SQL tools and recommendation systems in production. About 8 years in machine learning.
+
+Key facts: In 2026, rebuilt a product recommendation model for branch staff (1.3M+ recommendations over 300K+ products; expert-rated good picks up from 61% to 78%; refresh cut from 4 days to 4 hours) and co-built a graph-RAG assistant used by 150+ people at a 96% source hit rate and 87% answer correctness. A test-versus-control pilot of the earlier model lifted same-order accessory add-ons by 13%. Shipped six systems and pilots in 2026, won first place at an internal hackathon, and led virtual operations for the Grainger Analytics Fair 2026. Earlier: LLM-verified upsell over 10M+ SKU combinations and transformer summarization of 5.9M+ chats and 140K+ calls in under 100 ms. One granted US patent (US12301589B2) and one published application (US20240095774A1). 196 citations on Google Scholar. Previously ML engineer at Dell Technologies; MS Data Science, Indiana University Bloomington.
+
+## Profile
+
+- [AGENTS.md](https://github.com/immanuelsavio/immanuelsavio/blob/master/AGENTS.md): full facts with sources and rules for agents; newer than the website when they disagree
+- [Website](https://immanuelsavio.com): portfolio, experience, research and talks
+
+## Writing
+
+- [Do You Need a Generative LLM for Every AI Decision?](https://immanuelsavio.com/blog/jev-decision-models): benchmark of a typed decision model against GPT-5 nano, GPT-5.6 Luna and Llama 3.3 70B on routing, escalation and severity
+- [What is TOON?](https://immanuelsavio.com/blog/what-is-toon): a token-light alternative to JSON for LLM prompts
+
+## Research
+
+- [Google Scholar](https://scholar.google.com/citations?user=B5MnxtIAAAAJ&hl=en): 5 papers, 196 citations
+- [US12301589B2](https://patents.google.com/patent/US12301589B2/): Intrusion Detection Using Machine Learning (granted 2025)
+- [US20240095774A1](https://patents.google.com/patent/US20240095774A1/): Handling Under-Performing Searches (application published 2024)
+
+## Optional
+
+- [AI4 2024 talk](https://youtu.be/2Ika2I8Jxl4)
+- [LinkedIn](https://linkedin.com/in/immanuelsavio)

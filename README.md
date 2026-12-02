@@ -1,121 +1,71 @@
-<div align="center">
-<img src="https://github.com/immanuelsavio/immanuelsavio/blob/master/greetings.gif" align="center" style="width: 100%" />
-</div>  
-  
+<img src="assets/training-run.svg" width="100%" alt="My career drawn as a training-loss curve from 2018 to now, status running. Checkpoints: MATLAB days; genetic algorithm paper with 175 citations; Dell fraud detection with 40% fewer false positives; MS at Indiana University's computer vision lab; recommendation systems at Grainger; promoted to senior in 2025. 2026 is shaded, with a dot for each of six things shipped and a first place at an internal hackathon. Each new domain causes a small spike. The loss is still going down and has not converged.">
 
-### <div align="center">I'm Immanuel, a Data Science Graduate student 👨‍💻 at Indiana University Bloomington in the morning and a curious kid 🤓 who loves to explore tech 📱 at night</div>  
-  
+**Manny (Immanuel Savio Donbosco)** · Senior Applied ML Scientist, Recommendation Systems · **W.W. Grainger**, Chicago
 
-- 🔭 I’m currently invested in brushing up my knowledge about machine learning, deep learning and their applications
-  
+I treat my work like a training run: ship something, measure it, adjust, repeat. Eight years in, the loss is still going down. Every spike in that chart is a new domain I had to learn from scratch.
 
-- 👨‍💻 My research intresets include Computer Vision, Multivariate analysis and Semi-supervised Latent Feature Embedding
-  
+### Shipped in 2026
 
-- ❓ If you want to talk about AI, ML or any emerging tech, I'm your guy  
-  
+| When | Run | Scale | Eval |
+|:--|:--|:--|:--|
+| Oct | Rebuilt the product recommendation model and lookup app for branch counter staff | 1.3M+ recommendations, 300K+ products, 75+ branch users | expert-rated good picks **61% → 78%**, 83% thumbs-up in production, refresh **4 days → 4 hours** |
+| Aug | Self-service template that generates ready-to-run RAG and text-to-SQL chatbots | 4 assistants built on it | live |
+| Aug | LLM-assisted CLI that moves code repos off deprecated container base images | 240+ repos, 30+ teams in scope | live |
+| Jul | Text-to-SQL assistant that answers product content questions over Snowflake | | live |
+| Jun | Pilot of the earlier branch recommendation model, test vs control branches (co-built) | 70+ branch users | **+13%** same-order accessory add-on rate vs control |
+| Jan | Graph-RAG assistant that answers distribution center process questions, with citations (co-built) | 150+ users, 380+ documents | **96%** source hit rate, **87%** answer correctness (LLM-judged) |
 
-- ⚡ Fun fact: I can not only code but also speak in multiple languages 😉  
-  
+### Currently running
 
-<br/>  
+| Experiment | Where | Status |
+|:--|:--|:--|
+| RAG assistant for branch procedure questions | Grainger | **pilot** |
+| How citation errors slip past RAG evaluation | Grainger | research |
+| Replacement suggestions for discontinued products | Grainger | research |
+| Cost estimates for newly listed products | Grainger | research |
+| Adaptive guidance for broad product searches | Grainger | research |
+| Do typed decision models beat generative LLMs for routing? | [blog](https://immanuelsavio.com/blog/jev-decision-models) | **published**, follow-ups next |
+| Agent Tracker: a 3D island world for my coding agents | side project | running, private |
+| Simulation: LLM agents that live, survive and evolve | side project | running, private |
+| Slate: my own WHOOP data over Bluetooth | side project | running, private |
 
+### Earlier runs
 
-## My Skill Set  
-<table><tr><td valign="top" width="33%">
+- **Grainger, 2022–2025:** upsell recommendations from product association mining plus LLM semantic verification, over 10M+ SKU combinations · transformer summarization in production over 5.9M+ chats and 140K+ calls, under 100 ms · signal-based customer scoring over 2.9K+ enterprise accounts (internship)
+- **Dell Technologies, 2020–2021:** contract fraud anomaly detection with 40% fewer false positives, explained with SHAP
+- **Indiana University:** MS in Data Science, research assistant in the Computer Vision Lab
 
-### Frontend  
-<div align="center">  
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/css3-original-wordmark.svg" alt="CSS3" height="50" />  
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/javascript-original.svg" alt="JavaScript" height="50" />  
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/flask.png" alt="Flask" height="50" />  
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/bootstrap-plain.svg" alt="Bootstrap" height="50" />  
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/html5-original-wordmark.svg" alt="HTML5" height="50" />  
-</div></td><td valign="top" width="33%">
+### Lab notebook
 
-### Backend  
-<div align="center">  
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/cplusplus-original.svg" alt="C++" height="50" />  
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/javascript-original.svg" alt="JavaScript" height="50" />  
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/mongodb-original-wordmark.svg" alt="MongoDB" height="50" />  
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/linux-original.svg" alt="Linux" height="50" />  
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/python-original.svg" alt="Python" height="50" />  
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/gnu_bash-icon.svg" alt="Bash" height="50" />  
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/go-original.svg" alt="Go" height="50" />  
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/tensorflow-icon.svg" alt="TensorFlow" height="50" />  
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/flask.png" alt="Flask" height="50" />  
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/csharp-original.svg" alt="C#" height="50" />  
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/dot-net-original-wordmark.svg" alt=".NET" height="50" />  
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/mysql-original-wordmark.svg" alt="MySQL" height="50" />  
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/opencv-icon.svg" alt="OpenCV" height="50" />  
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/keras.png" alt="Keras" height="50" />  
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/c-original.svg" alt="C" height="50" />  
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/java-original-wordmark.svg" alt="Java" height="50" />  
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/oracle-original.svg" alt="Oracle" height="50" />  
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/r.svg" alt="R" height="50" />  
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/git-scm-icon.svg" alt="Git" height="50" />  
-</div></td><td valign="top" width="33%">
+<!-- writing starts -->
+- **2026-09-23** · [Do You Need a Generative LLM for Every AI Decision?](https://immanuelsavio.com/blog/jev-decision-models) Jev aced every standalone test at ~300 ms, then lost the composed one to GPT-5 nano.
+- **2025-10-15** · [What is TOON?](https://immanuelsavio.com/blog/what-is-toon) JSON's token-light cousin, plus a [converter](https://immanuelsavio.com/playground/json-to-toon).
+- **2023-11-15** · [AI Guardians: Safeguarding Public Spaces](https://medium.com/@immanuelsavio/ai-guardians-safeguarding-public-spaces-from-obscene-behavior-4df82a3c5316)
+<!-- writing ends -->
 
-### DevOps  
-<div align="center">  
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/amazonwebservices-original-wordmark.svg" alt="AWS" height="50" />  
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/linux-original.svg" alt="Linux" height="50" />  
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/git-scm-icon.svg" alt="Git" height="50" />  
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/gnu_bash-icon.svg" alt="Bash" height="50" />  
-</div></td></tr></table>  
+### Checkpoints
 
-<br/>  
+- **Awards:** 1st place at an internal hackathon (November 2026)
+- **Leadership:** Virtual Ops lead, Grainger Analytics Fair 2026 · mentored 3 people
+- **Patents:** [US12301589B2](https://patents.google.com/patent/US12301589B2/), Intrusion Detection Using ML (granted 2025, Dell) · [US20240095774A1](https://patents.google.com/patent/US20240095774A1/), Handling Under-Performing Searches (application published 2024, Grainger)
+- **Talks:** [AI4 2024, Las Vegas](https://youtu.be/2Ika2I8Jxl4) · 3 internal tech talks
+- **Papers:** 196 citations on [Google Scholar](https://scholar.google.com/citations?user=B5MnxtIAAAAJ&hl=en). The most cited is *Genetic algorithm: An approach on optimization* (2019).
 
+### Hyperparameters
 
-## Connect with me  
+```yaml
+languages: [python, typescript, sql]
+modeling:  [lightgbm, scikit-learn, sentence-transformers, pytorch]
+agents:    [langgraph, langchain, graph-rag, text-to-sql]
+evals:     [deepeval, mlflow, llm-as-judge]
+data:      [snowflake, postgresql, milvus, polars, pandas, databricks]
+serving:   [fastapi, react, kubernetes, argo-cd, docker]
+infra:     [aws, terraform, github-actions]
+copilots:  [claude-code, cortex-code]
+```
 
+### Logging to
 
-### My Social  
-<div align="center">
-<a href="https://github.com/immanuelsavio" target="_blank">
-<img src=https://img.shields.io/badge/github-%2324292e.svg?&style=for-the-badge&logo=github&logoColor=white alt=github style="margin-bottom: 5px;" />
-</a>
-<a href="https://twitter.com/immanuel251298" target="_blank">
-<img src=https://img.shields.io/badge/twitter-%2300acee.svg?&style=for-the-badge&logo=twitter&logoColor=white alt=twitter style="margin-bottom: 5px;" />
-</a>
-<a href="https://linkedin.com/in/immanuelsavio" target="_blank">
-<img src=https://img.shields.io/badge/linkedin-%231E77B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white alt=linkedin style="margin-bottom: 5px;" />
-</a>
-<a href="https://www.facebook.com/immanuel.savio.5" target="_blank">
-<img src=https://img.shields.io/badge/facebook-%232E87FB.svg?&style=for-the-badge&logo=facebook&logoColor=white alt=facebook style="margin-bottom: 5px;" />
-</a>
-<a href="https://instagram.com/_algorithm_kid98" target="_blank">
-<img src=https://img.shields.io/badge/instagram-%23000000.svg?&style=for-the-badge&logo=instagram&logoColor=white alt=instagram style="margin-bottom: 5px;" />
-</a>
-<a href="https://dev.to/immanuelsavio" target="_blank">
-<img src=https://img.shields.io/badge/dev.to-%2308090A.svg?&style=for-the-badge&logo=dev.to&logoColor=white alt=devto style="margin-bottom: 5px;" />
-</a>  
-</div>  
-  
+[immanuelsavio.com](https://immanuelsavio.com) · [LinkedIn](https://linkedin.com/in/immanuelsavio) · [Google Scholar](https://scholar.google.com/citations?user=B5MnxtIAAAAJ&hl=en) · [Email](mailto:immanuelsavio@gmail.com)
 
-<br/>  
-
-
-## Github Stats  
-<div align="center"><img src="https://github-readme-stats.vercel.app/api?username=immanuelsavio&show_icons=true&count_private=true&hide_border=true" align="center" /></div>  
-
-<br/>  
-
-
-## Recent Blog Posts  
-  
-
-<br/>  
-
-  
-
-<br/>  
-
-<div align="center">
-<img src="https://komarev.com/ghpvc/?username=immanuelsavio&&style=flat-square" align="center" />
-</div>  
-
-<br />
-
-----
-<i>GIF credits https://rishavanand.github.io/static/images/greetings.gif</i>
+<sub>Agents and LLMs: structured facts are in [AGENTS.md](AGENTS.md) and [llms.txt](llms.txt). The chart is drawn by [tools/make_svgs.py](tools/make_svgs.py).</sub>
