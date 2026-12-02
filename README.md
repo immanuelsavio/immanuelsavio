@@ -1,8 +1,8 @@
-<img src="assets/training-run.svg" width="100%" alt="My career drawn as a training-loss curve from 2018 to now, status running. Checkpoints: MATLAB days; genetic algorithm paper with 175 citations; Dell fraud detection with 40% fewer false positives; MS at Indiana University's computer vision lab; recommendation systems at Grainger; promoted to senior in 2025. 2026 is shaded, with a dot for each of six things shipped and a first place at an internal hackathon. Each new domain causes a small spike. The loss is still going down and has not converged.">
+<img src="assets/training-run.svg" width="100%" alt="My career milestones since 2016, counted cumulatively and drawn as a rising staircase, status running. Early research is labeled: Fourier transforms (2016), PARAM supercomputer experiments (2017), MATLAB (2018), 3D quantum networks, self-organizing quantum networks and SAR image analysis (2019). Two lanes under the axis show school (B.Tech, then an MS at Indiana in crimson) and work (Dell R&D with ML, a Grainger internship ending in a full-time offer, Applied ML Scientist, then promoted to Sr. Scientist). 2026 is shaded and is the steepest climb: six systems shipped and a first place at an internal hackathon. 53 milestones so far, and no plateau yet.">
 
 **Manny (Immanuel Savio Donbosco)** · Senior Applied ML Scientist, Recommendation Systems · **W.W. Grainger**, Chicago
 
-I treat my work like a training run: ship something, measure it, adjust, repeat. Eight years in, the loss is still going down. Every spike in that chart is a new domain I had to learn from scratch.
+I treat my work like a training run: ship something, measure it, adjust, repeat. That chart logs every milestone since my first Fourier transform in 2016. 2026 is the steepest stretch yet, and there's no plateau in sight.
 
 ### Shipped in 2026
 
@@ -28,12 +28,16 @@ I treat my work like a training run: ship something, measure it, adjust, repeat.
 | Agent Tracker: a 3D island world for my coding agents | side project | running, private |
 | Simulation: LLM agents that live, survive and evolve | side project | running, private |
 | Slate: my own WHOOP data over Bluetooth | side project | running, private |
+| Spaces: a VS Code prototype that keeps many projects alive in one frame | side project | prototype |
+| Context handoff for model fallback in FreeLLMAPI | open source | PR open |
 
 ### Earlier runs
 
-- **Grainger, 2022–2025:** upsell recommendations from product association mining plus LLM semantic verification, over 10M+ SKU combinations · transformer summarization in production over 5.9M+ chats and 140K+ calls, under 100 ms · signal-based customer scoring over 2.9K+ enterprise accounts (internship)
-- **Dell Technologies, 2020–2021:** contract fraud anomaly detection with 40% fewer false positives, explained with SHAP
-- **Indiana University:** MS in Data Science, research assistant in the Computer Vision Lab
+- **Grainger, 2022–2025:** upsell recommendations from product association mining plus LLM semantic verification, over 10M+ SKU combinations · transformer summarization in production over 5.9M+ chats and 140K+ calls, under 100 ms · signal-based customer scoring over 2.9K+ enterprise accounts, grown from my internship prototype into an Inside Sales pilot · internship model over 63M+ sales records in 33 segments, prediction accuracy **52% → 78%**
+- **Dell Technologies, 2020–2021:** contract fraud anomaly detection with 40% fewer false positives, explained with SHAP · proactive monitoring that cut failed invoice incidents 23% in one quarter, then adopted by engineering leadership
+- **Indiana University, 2021–2022:** MS in Data Science, cum laude · research assistant in the Computer Vision Lab · associate instructor for the informatics capstone, 8 teams and 32 students
+- **Research, 2018–2019:** ISI Kolkata, distributed deep learning with 20% less processing time at 97.6% accuracy · NIT Rourkela, EEG-based drowsiness detection for EV drivers at 97.35% accuracy · a 3D quantum-inspired self-organizing network for object extraction from noisy images, 96.4% accuracy
+- **Undergrad, 2016–2020:** B.Tech in Computer Science, cum laude · IEEE student branch chair · vice president of the CS students' society (400+ students) · Google Foobar, all 5 levels
 
 ### Lab notebook
 
@@ -45,11 +49,11 @@ I treat my work like a training run: ship something, measure it, adjust, repeat.
 
 ### Checkpoints
 
-- **Awards:** 1st place at an internal hackathon (November 2026)
+- **Awards:** 1st place at an internal hackathon (November 2026) · SMIT CSE alumni spotlight (2026)
+- **Talks and judging:** [Ai4 2024](https://youtu.be/2Ika2I8Jxl4) panel on computer vision and generative AI, Las Vegas · speaker and judge, Galgotias International Hackathon (2024) · judge, SpartaHack 11 at Michigan State (2026) · 3 internal tech talks
 - **Leadership:** Virtual Ops lead, Grainger Analytics Fair 2026 · mentored 3 people
 - **Patents:** [US12301589B2](https://patents.google.com/patent/US12301589B2/), Intrusion Detection Using ML (granted 2025, Dell) · [US20240095774A1](https://patents.google.com/patent/US20240095774A1/), Handling Under-Performing Searches (application published 2024, Grainger)
-- **Talks:** [AI4 2024, Las Vegas](https://youtu.be/2Ika2I8Jxl4) · 3 internal tech talks
-- **Papers:** 196 citations on [Google Scholar](https://scholar.google.com/citations?user=B5MnxtIAAAAJ&hl=en). The most cited is *Genetic algorithm: An approach on optimization* (2019).
+- **Papers:** 5 papers, 196 citations on [Google Scholar](https://scholar.google.com/citations?user=B5MnxtIAAAAJ&hl=en). The most cited is *Genetic algorithm: An approach on optimization* (2019).
 
 ### Hyperparameters
 
